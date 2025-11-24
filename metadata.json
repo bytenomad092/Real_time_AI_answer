@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Live Search",
+  "description": "Real-time AI search engine powered by Gemini 2.5 Flash Grounding. Get up-to-date answers with cited web sources.",
+  "requestFramePermissions": []
+}
